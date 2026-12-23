@@ -1,0 +1,449 @@
+/* Section 4: Tasarım Temelleri (UI Foundations) */
+
+.ds-fd-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.ds-fd-card-title {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin-top: 4px;
+  color: var(--green);
+}
+
+.ds-fd-card-sub {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.ds-fd-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: #3f4b37;
+}
+
+/* 1. Spacing Scale (Horizontal Bar Chart) */
+.ds-fd-space-list {
+  display: grid;
+  gap: 11px;
+}
+
+.ds-fd-space-row {
+  display: grid;
+  grid-template-columns: 76px 52px 54px minmax(80px, 1fr) 1.1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--ui-surface, #f5f7ec);
+  border: 1px solid #e1e7d5;
+}
+
+.ds-fd-space-token {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.ds-fd-space-px {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--green);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ds-fd-space-rem {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  color: #4f5b46;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ds-fd-space-track {
+  height: 14px;
+  background: #e5ead9;
+  border-radius: 999px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+
+.ds-fd-space-bar {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--lime) 0%, #86b300 100%);
+  border: 1px solid #6e9400;
+  min-width: 6px;
+}
+
+.ds-fd-space-bar--dark {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.ds-fd-space-note {
+  font-size: 11px;
+  color: #4a5642;
+  line-height: 1.4;
+  text-align: right;
+}
+
+/* 2. Border Radius */
+.ds-fd-radius-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ds-fd-radius-item {
+  background: #ffffff;
+  border: 1px solid var(--ui-border, #cbd2bd);
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ds-fd-radius-stage {
+  height: 76px;
+  background: var(--ui-surface, #f5f7ec);
+  border: 1px dashed #b9c4a6;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+}
+
+.ds-fd-radius-box {
+  width: 100%;
+  height: 46px;
+  background: var(--lime);
+  border: 2px solid var(--green);
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--green);
+  letter-spacing: -0.01em;
+}
+
+.ds-fd-radius-box--pill {
+  width: 84%;
+  height: 36px;
+  background: var(--green);
+  color: var(--lime);
+}
+
+.ds-fd-radius-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ds-fd-radius-name {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.ds-fd-radius-name code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--beige);
+  color: var(--green);
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.ds-fd-radius-usage {
+  font-size: 11px;
+  color: #4f5b46;
+  line-height: 1.45;
+}
+
+/* 3. Elevation (Shadow & Depth) */
+.ds-fd-elev-list {
+  display: grid;
+  gap: 14px;
+}
+
+.ds-fd-elev-item {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 14px;
+  align-items: center;
+}
+
+.ds-fd-elev-item--0 {
+  border: 1px solid #cbd2bd;
+  box-shadow: none;
+}
+
+.ds-fd-elev-item--1 {
+  border: 1px solid #e1e6d6;
+  box-shadow: 0 2px 8px rgba(18, 45, 0, 0.04);
+}
+
+.ds-fd-elev-item--2 {
+  border: 1px solid #e1e6d6;
+  box-shadow: 0 12px 30px rgba(18, 45, 0, 0.08);
+}
+
+.ds-fd-elev-item--3 {
+  border: 1px solid #dde3d2;
+  box-shadow: 0 18px 40px rgba(18, 45, 0, 0.14);
+}
+
+.ds-fd-elev-item--4 {
+  border: 1px solid #d5dcc8;
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.2);
+}
+
+.ds-fd-elev-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--beige);
+  border: 1px solid var(--ui-border, #cbd2bd);
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.ds-fd-elev-item--4 .ds-fd-elev-badge {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--lime);
+}
+
+.ds-fd-elev-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ds-fd-elev-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ds-fd-elev-role {
+  font-size: 11px;
+  font-weight: 600;
+  color: #4f5b46;
+}
+
+.ds-fd-elev-css {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10.5px;
+  color: #3f4b37;
+  background: var(--ui-surface, #f5f7ec);
+  border: 1px solid #e4e9d9;
+  border-radius: 6px;
+  padding: 4px 8px;
+  margin-top: 3px;
+  word-break: break-word;
+}
+
+/* 4. 12-Column Grid & Breakpoints */
+.ds-fd-grid-diagram {
+  background: var(--ui-surface, #f5f7ec);
+  border: 1px solid var(--ui-border, #cbd2bd);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.ds-fd-grid-ruler {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #45523d;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px dashed #bfc9ac;
+  flex-wrap: wrap;
+}
+
+.ds-fd-grid-cols {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 8px;
+  position: relative;
+}
+
+.ds-fd-grid-col {
+  height: 116px;
+  border-radius: 8px;
+  background: rgba(181, 224, 0, 0.24);
+  border: 1px solid #9fc400;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 2px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.ds-fd-grid-gutter-tag {
+  font-size: 9px;
+  font-weight: 700;
+  color: #4d5d3f;
+  writing-mode: horizontal-tb;
+}
+
+.ds-fd-grid-sample-spans {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.ds-fd-span-bar {
+  background: var(--green);
+  color: #ffffff;
+  border-radius: 7px;
+  padding: 6px 8px;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ds-fd-span-bar--5 {
+  grid-column: span 5;
+}
+
+.ds-fd-span-bar--7 {
+  grid-column: span 7;
+  background: #23470b;
+  color: var(--lime);
+}
+
+.ds-fd-bp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.ds-fd-bp-card {
+  background: var(--ui-surface, #f5f7ec);
+  border: 1px solid var(--ui-border, #cbd2bd);
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ds-fd-bp-card--active {
+  background: var(--beige);
+  border-color: #9ec400;
+}
+
+.ds-fd-bp-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: #ffffff;
+  border: 1px solid var(--ui-border, #cbd2bd);
+  display: grid;
+  place-items: center;
+  color: var(--green);
+}
+
+.ds-fd-bp-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ds-fd-bp-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.ds-fd-bp-range {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: #3f4b37;
+}
+
+.ds-fd-bp-meta {
+  font-size: 11px;
+  color: #4f5b46;
+  line-height: 1.45;
+  padding-top: 8px;
+  border-top: 1px solid #d7dec9;
+}
+
+@media (max-width: 1100px) {
+  .ds-fd-radius-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .ds-fd-space-row {
+    grid-template-columns: 68px 44px 1fr;
+    gap: 8px;
+  }
+  .ds-fd-space-rem,
+  .ds-fd-space-note {
+    display: none;
+  }
+  .ds-fd-radius-grid {
+    grid-template-columns: 1fr;
+  }
+  .ds-fd-bp-grid {
+    grid-template-columns: 1fr;
+  }
+  .ds-fd-grid-cols {
+    gap: 4px;
+  }
+  .ds-fd-grid-col {
+    height: 82px;
+    font-size: 8px;
+  }
+}

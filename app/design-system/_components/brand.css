@@ -1,0 +1,549 @@
+/* Section 01: Brand & Corporate Identity */
+
+.ds-brand-showcase {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 230px;
+  gap: 28px;
+}
+
+.ds-brand-showcase-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ds-brand-top-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ds-brand-num {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: var(--beige);
+  color: var(--green);
+  border: 1px solid var(--ui-border);
+}
+
+.ds-card-lime .ds-brand-num {
+  background: rgba(18, 45, 0, 0.1);
+  color: var(--green);
+  border-color: rgba(18, 45, 0, 0.24);
+}
+
+.ds-card-lime .ds-label {
+  color: #2f4d00;
+}
+
+.ds-card-green .ds-brand-num {
+  background: rgba(181, 224, 0, 0.16);
+  color: var(--lime);
+  border-color: rgba(181, 224, 0, 0.35);
+}
+
+.ds-brand-head-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ds-brand-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 12px;
+}
+
+.ds-brand-wordmark {
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 38px;
+  letter-spacing: -0.058em;
+  font-weight: 800;
+  line-height: 1;
+  display: inline-block;
+}
+
+.ds-brand-wordmark > span {
+  font-weight: 500;
+}
+
+.ds-brand-wordmark-inverse > span {
+  color: var(--lime);
+}
+
+.ds-brand-sub {
+  display: block;
+  font-size: 8.5px;
+  letter-spacing: 1.6px;
+  font-weight: 750;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+
+.ds-brand-showcase-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ui-border);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ds-card-lime .ds-brand-showcase-foot {
+  border-top-color: rgba(18, 45, 0, 0.16);
+  color: var(--green);
+}
+
+.ds-card-green .ds-brand-showcase-foot {
+  border-top-color: rgba(255, 255, 255, 0.14);
+  color: #c6d5a8;
+}
+
+.ds-brand-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  opacity: 0.85;
+}
+
+/* Logomark & Anatomy Card */
+
+.ds-anatomy-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ds-anatomy-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ds-anatomy-head h3 {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-top: 6px;
+}
+
+.ds-anatomy-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 16px;
+}
+
+.ds-anatomy-box {
+  position: relative;
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ds-anatomy-canvas {
+  position: relative;
+  min-height: 168px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background-image:
+    linear-gradient(to right, rgba(18, 45, 0, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 45, 0, 0.05) 1px, transparent 1px);
+  background-size: 16px 16px;
+  background-color: #ffffff;
+  border: 1px dashed #b5bfa4;
+  overflow: hidden;
+}
+
+.ds-anatomy-ratio {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.5px;
+}
+
+.ds-anatomy-dim {
+  position: absolute;
+  bottom: 8px;
+  right: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.ds-safezone-frame {
+  position: relative;
+  padding: 18px;
+  border: 1px dashed #638300;
+  border-radius: 10px;
+}
+
+.ds-safezone-tag {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  padding: 0 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9px;
+  font-weight: 800;
+  color: #4f6900;
+}
+
+.ds-safezone-tag-side {
+  position: absolute;
+  left: -7px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ffffff;
+  padding: 2px 3px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9px;
+  font-weight: 800;
+  color: #4f6900;
+}
+
+.ds-app-squircle {
+  width: 84px;
+  height: 84px;
+  background: var(--lime);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  color: var(--green);
+  font-family: Manrope, Arial, sans-serif;
+  font-weight: 800;
+  font-size: 50px;
+  line-height: 1;
+  letter-spacing: -6px;
+  padding-right: 6px;
+  box-shadow: inset 0 0 0 1px rgba(18, 45, 0, 0.12);
+}
+
+.ds-kobil-stage {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border: 1px dashed #638300;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.ds-kobil-svg {
+  width: 32px;
+  height: 36px;
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ds-kobil-word {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--green);
+}
+
+.ds-anatomy-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.ds-anatomy-meta strong {
+  color: var(--green);
+  font-weight: 750;
+}
+
+/* 1.7px Icon Grid */
+
+.ds-icon-spec-wrap {
+  border-top: 1px solid var(--ui-border);
+  padding-top: 20px;
+}
+
+.ds-icon-spec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.ds-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ds-icon-cell {
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+  padding: 12px 6px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.ds-icon-cell svg {
+  width: 22px;
+  height: 22px;
+  color: var(--green);
+}
+
+.ds-icon-cell span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+/* Brand Pattern & Seal Card */
+
+.ds-pattern-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.ds-pattern-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ds-pattern-head h3 {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-top: 6px;
+  color: #ffffff;
+}
+
+.ds-pattern-stage {
+  position: relative;
+  flex: 1;
+  min-height: 270px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0d2100;
+  border: 1px solid rgba(181, 224, 0, 0.28);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ds-pattern-circuits {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.34;
+  pointer-events: none;
+}
+
+.ds-pattern-orbit {
+  position: absolute;
+  right: -54px;
+  bottom: -64px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 23px solid var(--lime);
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.ds-pattern-orbit-inner {
+  position: absolute;
+  right: -12px;
+  bottom: -22px;
+  width: 156px;
+  height: 156px;
+  border-radius: 50%;
+  border: 14px solid var(--blue);
+  opacity: 0.32;
+  pointer-events: none;
+}
+
+.ds-pattern-orbit-outer {
+  position: absolute;
+  left: -48px;
+  top: -58px;
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  border: 1px dashed rgba(123, 198, 242, 0.45);
+  pointer-events: none;
+}
+
+.ds-pattern-swatch-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ds-pattern-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(18, 45, 0, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ds-pattern-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.ds-pattern-dot-green {
+  background: var(--green);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.ds-pattern-dot-lime {
+  background: var(--lime);
+}
+
+.ds-pattern-dot-blue {
+  background: var(--blue);
+}
+
+.ds-pattern-seal-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ds-pattern-caption {
+  max-width: 24ch;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #d2dcc3;
+}
+
+.ds-pattern-seal {
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--lime);
+  color: var(--green);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 4px rgba(181, 224, 0, 0.25);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+}
+
+.ds-pattern-seal-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px dashed var(--green);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 6px;
+}
+
+.ds-pattern-seal-mark {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+.ds-pattern-seal-text {
+  font-size: 7.5px;
+  font-weight: 800;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.ds-pattern-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  color: #c6d5a8;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+@media (max-width: 1100px) {
+  .ds-icon-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .ds-anatomy-grid {
+    grid-template-columns: 1fr;
+  }
+  .ds-brand-wordmark {
+    font-size: 32px;
+  }
+  .ds-pattern-seal-wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

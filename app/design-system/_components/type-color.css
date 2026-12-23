@@ -1,0 +1,815 @@
+/* ==========================================================================
+   Section 2 (Tipografi Sistemi) & Section 3 (Renk Paleti & Yüzeyler)
+   ========================================================================== */
+
+/* ---------- Section 2: Font Ailesi Vitrini ---------- */
+
+.ds-type-showcase {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 310px;
+}
+
+.ds-type-showcase-head {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ds-type-head-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ds-type-bleed-stage {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 148px;
+  margin: 4px -26px -12px 0;
+  padding-right: 12px;
+}
+
+.ds-type-starburst {
+  position: absolute;
+  top: -4px;
+  right: 26px;
+  width: 44px;
+  height: 44px;
+  pointer-events: none;
+}
+
+.ds-type-starburst-dark {
+  fill: var(--green);
+  color: var(--lime);
+  opacity: 0.9;
+}
+
+.ds-type-starburst-lime {
+  fill: var(--lime);
+  color: var(--green);
+  opacity: 0.95;
+}
+
+.ds-type-specimen-manrope {
+  font-family: Manrope, Arial, sans-serif;
+  font-size: clamp(110px, 13.5vw, 174px);
+  font-weight: 800;
+  line-height: 0.84;
+  letter-spacing: -0.065em;
+  white-space: nowrap;
+  color: var(--green);
+  transform: translate(4px, 10px);
+  user-select: none;
+}
+
+.ds-type-specimen-georgia {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(114px, 14vw, 180px);
+  line-height: 0.82;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  color: var(--blue);
+  transform: translate(4px, 10px);
+  user-select: none;
+}
+
+.ds-type-specimen-georgia-sub {
+  color: var(--lime);
+}
+
+.ds-type-meta-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(18, 45, 0, 0.14);
+}
+
+.ds-card-green .ds-type-meta-row {
+  border-top-color: rgba(255, 255, 255, 0.16);
+}
+
+.ds-type-meta-item strong {
+  display: block;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.ds-type-meta-item span {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.45;
+}
+
+.ds-card-green .ds-type-meta-item span {
+  color: #c6d5a8;
+}
+
+.ds-type-rule-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 11px;
+  line-height: 1.5;
+  color: #e7ebdf;
+}
+
+.ds-type-swatch-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.ds-type-swatch-dot-blue {
+  background: var(--blue);
+}
+
+.ds-type-swatch-dot-lime {
+  background: var(--lime);
+}
+
+/* ---------- Section 2: Karakter Seti & Glifler ---------- */
+
+.ds-glyph-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.ds-glyph-group {
+  padding-top: 14px;
+  border-top: 1px solid var(--ui-border);
+}
+
+.ds-glyph-group:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.ds-glyph-label {
+  display: block;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.ds-glyph-set {
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+  color: var(--green);
+  word-break: break-word;
+}
+
+.ds-glyph-set-lower {
+  font-weight: 500;
+  font-size: 19px;
+  letter-spacing: 0.03em;
+}
+
+.ds-glyph-set-num {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 0.1em;
+}
+
+.ds-glyph-symbols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ds-glyph-tile {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid var(--ui-border);
+  display: inline-grid;
+  place-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.ds-glyph-tile-accent {
+  background: var(--lime);
+  border-color: #9ec400;
+  font-weight: 800;
+}
+
+/* ---------- Section 2: Hiyerarşi & Ağırlık Tablosu ---------- */
+
+.ds-scale-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ds-scale-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-scale-row {
+  display: grid;
+  grid-template-columns: 112px 1fr auto;
+  align-items: baseline;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e7ece0;
+}
+
+.ds-scale-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.ds-scale-token {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ds-scale-spec {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ds-scale-sample {
+  color: var(--green);
+  min-width: 0;
+}
+
+.ds-scale-h1 {
+  font-size: clamp(34px, 3.2vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+}
+
+.ds-scale-h2 {
+  font-size: clamp(26px, 2.4vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.ds-scale-h3 {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.ds-scale-h4 {
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+}
+
+.ds-scale-body1 {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.ds-scale-body2 {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.ds-scale-caption {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+
+.ds-weight-ladder {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ui-border);
+}
+
+.ds-weight-chip {
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+  padding: 12px 10px;
+}
+
+.ds-weight-sample {
+  display: block;
+  font-size: 20px;
+  line-height: 1.1;
+  color: var(--green);
+  margin-bottom: 6px;
+}
+
+.ds-weight-300 { font-weight: 300; }
+.ds-weight-400 { font-weight: 400; }
+.ds-weight-500 { font-weight: 500; }
+.ds-weight-600 { font-weight: 600; }
+.ds-weight-700 { font-weight: 700; }
+.ds-weight-800 { font-weight: 800; }
+
+.ds-weight-name {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.ds-weight-num {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Section 3: Büyük Renk Kartları (Swatches) ---------- */
+
+.ds-swatch-section-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 4px;
+}
+
+.ds-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ds-swatch-card {
+  position: relative;
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 248px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(18, 45, 0, 0.14);
+}
+
+.ds-swatch-badge-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.ds-swatch-scallop {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+}
+
+.ds-swatch-scallop svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: rgba(18, 45, 0, 0.1);
+  stroke: rgba(18, 45, 0, 0.25);
+  stroke-width: 1.2;
+}
+
+.ds-swatch-dark .ds-swatch-scallop svg {
+  fill: rgba(255, 255, 255, 0.14);
+  stroke: rgba(255, 255, 255, 0.35);
+}
+
+.ds-swatch-scallop span {
+  position: relative;
+  z-index: 1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.ds-swatch-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.ds-swatch-cat {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.ds-swatch-token {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: rgba(18, 45, 0, 0.08);
+}
+
+.ds-swatch-dark .ds-swatch-token {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.ds-swatch-body {
+  margin-top: 28px;
+}
+
+.ds-swatch-name {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.ds-swatch-codes {
+  margin-top: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+}
+
+.ds-swatch-codes span {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.ds-swatch-role {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(18, 45, 0, 0.14);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ds-swatch-dark .ds-swatch-role {
+  border-top-color: rgba(255, 255, 255, 0.22);
+}
+
+/* Swatch background & WCAG-compliant foreground pairs */
+.ds-swatch-green {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+}
+
+.ds-swatch-lime {
+  background: var(--lime);
+  color: var(--green);
+  border-color: #9ec400;
+}
+
+.ds-swatch-blue {
+  background: var(--blue);
+  color: var(--green);
+  border-color: #5eb0df;
+}
+
+.ds-swatch-beige {
+  background: var(--beige);
+  color: var(--green);
+}
+
+.ds-swatch-yellow {
+  background: var(--yellow);
+  color: var(--green);
+  border-color: #dec038;
+}
+
+.ds-swatch-surface {
+  background: var(--ui-surface);
+  color: var(--green);
+}
+
+.ds-swatch-muted {
+  background: var(--muted);
+  color: #ffffff;
+  border-color: var(--muted);
+}
+
+.ds-swatch-border {
+  background: var(--ui-border);
+  color: var(--green);
+}
+
+/* ---------- Section 3: İmza Gradyan (Signature Gradient) ---------- */
+
+.ds-grad-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.ds-grad-preview-brand {
+  border-radius: 8px;
+  padding: 24px;
+  min-height: 156px;
+  background: linear-gradient(135deg, #122d00 0%, #567d14 48%, #b5e000 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.ds-grad-preview-brand strong {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.ds-grad-preview-brand span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: #eef6d6;
+}
+
+.ds-grad-diagram {
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ds-grad-vector-axis {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--ui-border);
+}
+
+.ds-grad-node {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.ds-grad-node-start {
+  background: #122d00;
+  border: 2px solid #122d00;
+}
+
+.ds-grad-node-end {
+  background: #b5e000;
+  border: 2px solid #122d00;
+}
+
+.ds-grad-axis-line {
+  flex: 1;
+  height: 1px;
+  background: repeating-linear-gradient(
+    to right,
+    #65715c 0,
+    #65715c 4px,
+    transparent 4px,
+    transparent 8px
+  );
+}
+
+.ds-grad-axis-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--green);
+  white-space: nowrap;
+}
+
+.ds-grad-axis-mid {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ds-grad-svg {
+  width: 100%;
+  height: 76px;
+  display: block;
+}
+
+.ds-grad-preview-light {
+  border-radius: 8px;
+  padding: 16px 18px;
+  border: 1px solid var(--ui-border);
+  background: linear-gradient(180deg, #ffffff 0%, #f5f7e9 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ds-grad-preview-light strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.ds-grad-preview-light span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* ---------- Section 3: Semantik Renkler ---------- */
+
+.ds-sem-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ds-sem-list {
+  display: grid;
+  gap: 10px;
+}
+
+.ds-sem-item {
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: center;
+  border: 1px solid rgba(18, 45, 0, 0.08);
+}
+
+.ds-sem-icon-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.ds-sem-icon-wrap svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ds-sem-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ds-sem-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ds-sem-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  display: inline-block;
+}
+
+.ds-sem-codes {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ds-sem-usage {
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 3px;
+  line-height: 1.45;
+}
+
+.ds-sem-success {
+  background: #e8f5e3;
+  color: #2a6f1b;
+}
+
+.ds-sem-warning {
+  background: #fef5db;
+  color: #8a5a00;
+}
+
+.ds-sem-error {
+  background: #fdecea;
+  color: #a33422;
+}
+
+.ds-sem-info {
+  background: #e6f3fb;
+  color: #1c5d8c;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1100px) {
+  .ds-swatch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ds-weight-ladder {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .ds-type-bleed-stage {
+    min-height: 112px;
+    margin-right: -20px;
+  }
+  .ds-type-specimen-manrope,
+  .ds-type-specimen-georgia {
+    font-size: clamp(86px, 22vw, 128px);
+  }
+  .ds-grad-axis-mid {
+    display: none;
+  }
+  .ds-type-meta-row {
+    grid-template-columns: 1fr;
+  }
+  .ds-scale-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .ds-scale-spec {
+    text-align: left;
+  }
+  .ds-weight-ladder {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ds-swatch-grid {
+    grid-template-columns: 1fr;
+  }
+}
